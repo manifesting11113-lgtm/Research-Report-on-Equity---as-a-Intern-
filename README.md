@@ -1,0 +1,9 @@
+# Research-Report-on-Equity---as-a-Intern-
+Conducted financial statement analysis to evaluate company performance and investment potential.
+Project Description
+
+This project presents a comprehensive Equity Research Portfolio developed through the analysis of multiple Indian listed companies, including Power Finance Corporation Ltd. (PFC), REC Ltd., Adani Power Ltd., Infosys Ltd., and Bajaj Holdings & Investment Ltd. (BHIL). The research covers detailed company and business analysis, financial statement analysis, revenue and profitability analysis, EPS, debt and liquidity, cash flow, financial ratios, company valuation, competitive positioning, industry and market environment, technical analysis, market sentiment, risk assessment, growth prospects, strategic initiatives, recent developments, ESG practices, and corporate governance. The project evaluates the financial strength, market position, valuation, growth drivers, risks, and future outlook of each company and provides investment recommendations, target prices, upside potential, and investment time horizons based on the research conducted. It demonstrates practical knowledge and skills in equity research, fundamental analysis, financial analysis, company valuation, investment analysis, technical analysis, market research, competitor analysis, risk analysis, ESG analysis, and investment decision-making.
+
+Disclaimer
+
+Disclaimer: This project is prepared for academic and research purposes only. The analysis, financial data, valuations, target prices, investment recommendations, and market views presented in this project are based on information and research conducted during the relevant project period. They should not be considered financial, investment, or professional advice. Investors should conduct their own research and consult a qualified financial professional before making any investment decisions.
